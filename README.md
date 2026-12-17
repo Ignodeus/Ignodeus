@@ -1,20 +1,25 @@
-### Hola, soy Ignodeus 👋
+# Hi, I'm Ignodeus 👋
 
-Aquí publico mis **proyectos personales** como software libre, para que puedan servir a otras personas.
+**English | [Español](README.es.md)**
 
-Me interesan las herramientas que **funcionan en tu propio equipo, sin depender de la nube**, y que respetan la privacidad de quien las usa.
+I build personal open-source software to solve real-world problems and make technology more accessible.
 
-#### 🚀 Proyectos destacados
+I'm particularly interested in tools that run locally, respect user privacy and reduce dependence on cloud services.
 
-| Proyecto | Qué hace | Tecnología |
+### Featured projects
+
+| Project | Description | Technology |
 |---|---|---|
-| [**Traducción en tiempo real**](https://github.com/Ignodeus/traduccion-en-tiempo-real) | App de escritorio para Windows que transcribe y traduce audio en directo (micrófono o audio del sistema) **100 % local**, sin enviar nada a Internet. | Python · Qt (PySide6) · Whisper · OPUS-MT |
-<!-- Añade aquí tus siguientes proyectos, una fila por proyecto. -->
+| [Real-Time Translation](https://github.com/Ignodeus/traduccion-en-tiempo-real) | Offline Windows desktop application for live audio transcription and translation from microphone or system audio. | Python · Qt (PySide6) · Whisper · OPUS-MT |
 
-#### 🛠️ Con qué trabajo
+### Technologies
 
 Python · PySide6 (Qt) · faster-whisper / CTranslate2 · Git
 
+### Collaboration
+
+Suggestions, bug reports and pull requests are welcome. My goal is to build useful tools that others can use, improve and share.
+
 ---
 
-<sub>Proyectos desarrollados con ayuda de asistentes de IA; la idea, las decisiones y las pruebas son mías. · <i>Personal open-source projects; feel free to open an issue or a pull request.</i></sub>
+<sub>Personal projects developed with AI assistance; ideas, design decisions and testing by Ignodeus.</sub>
